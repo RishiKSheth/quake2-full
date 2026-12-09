@@ -143,6 +143,8 @@ void ChasecamTrack(edict_t* ent) {
 	VectorCopy(ent->s.origin, ent->movedir); 
 }
 
+
+
 void Cmd_Chasecam_Toggle(edict_t* ent)
 {
 	if (ent->client->chasetoggle) {
