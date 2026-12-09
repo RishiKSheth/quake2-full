@@ -1307,6 +1307,8 @@ void ClientBegin (edict_t *ent)
 
 	ent->client = game.clients + (ent - g_edicts - 1);
 
+	gi.centerprintf(ent, "Welcome to my Quake 2 Mod: SupaHotFire");
+
 	if (deathmatch->value)
 	{
 		ClientBeginDeathmatch (ent);

@@ -321,6 +321,12 @@ void HelpComputer (edict_t *ent)
 		"xv 0 yv 54 cstring2 \"%s\" "		// help 1
 		"xv 0 yv 110 cstring2 \"%s\" "		// help 2
 		"xv 50 yv 164 string2 \" kills     goals    secrets\" "
+		"\n\n"
+		"xv 10000 yv 200 string2 \" Hello to Quake II MOD SupaHotFire.\" "
+		"xv 10000 yv 230 string2 \" Made edits to the movement engine and added a 3rd person camera .\" "
+		"xv 10000 yv 260 string2 \" activate 3rd person camera by going in the console and typing chasecam .\" "
+		"xv 10000 yv 290 string2 \" New Movement abilities: Forward Dash, Backward Dash, Right Dash, Supa Jump, Flying\" "
+		"\n\n"
 		"xv 50 yv 172 string2 \"%3i/%3i     %i/%i       %i/%i\" ", 
 		sk,
 		level.level_name,
