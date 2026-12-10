@@ -526,6 +526,8 @@ void G_SetStats (edict_t *ent)
 		ent->client->ps.stats[STAT_HELPICON] = 0;
 
 	ent->client->ps.stats[STAT_SPECTATOR] = 0;
+	
+	gi.centerprintf(ent, "Speed: %d\n", (int)fabs(ent->client->ps.pmove.velocity[0]));
 }
 
 /*
