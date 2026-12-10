@@ -333,8 +333,6 @@ void SV_CalcViewOffset(edict_t* ent)
 			v[2] = -22;
 		else if (v[2] > 30)
 			v[2] = 30;
-
-	VectorCopy (v, ent->client->ps.viewoffset);
 	}
 	else {
 		VectorSet(v, 0, 0, 0);
@@ -1095,4 +1093,6 @@ void ClientEndServerFrame(edict_t* ent)
 		DeathmatchScoreboardMessage(ent, ent->enemy);
 		gi.unicast(ent, false);
 	}
+	if (ent->client->chasetoggle == 1)
+		CheckChasecam_Viewent(ent);
 }
